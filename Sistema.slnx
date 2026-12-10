@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../ServicosDomain/ServicosDomain.csproj" />
+  <Project Path="../ServicosRepository/ServicosRepository.csproj" />
+  <Project Path="../ServicosService/ServicosService.csproj" Id="6ea5f0ea-2225-4412-97b8-b6efc57c18d8" />
+  <Project Path="ServicosApp.csproj" />
+</Solution>
