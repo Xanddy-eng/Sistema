@@ -53,7 +53,7 @@
   <Target Name="SignApplicationWithPfx" AfterTargets="Build"
           Condition="'$(SERVICOSAPP_PFX_PATH)' != '' and '$(SERVICOSAPP_PFX_PASSWORD)' != ''">
     <Exec Command="&quot;$(SignToolPath)&quot; sign /fd SHA256 /f &quot;$(SERVICOSAPP_PFX_PATH)&quot; /p &quot;$(SERVICOSAPP_PFX_PASSWORD)&quot; &quot;$(TargetDir)$(TargetName).exe&quot;" />
-    <Exec Command="&quot;$(SignToolPath)&quot; sign /fd SHA256 /f &quot;$(SERVICOSAPP_PFX_PATH)&quot; /p &quot;$(SERVICOSAPP_PFX_PASSWORD)&quot; &quot;$(TargetDir)$(TargetName).dll&quot;" />
+    <Exec Command="&quot;$(SignToolPath)&quot; sign /fd SHA256 /f &quot;$(SERVICOSAPP_PFX_PATH)&quot; /p &quot;$(SERVICOSAPP_PFX_PASSWORD)&quot; &quot;$(TargetDir)$(TargetName).dll&quot; &quot;$(TargetDir)ServicosDomain.dll&quot; &quot;$(TargetDir)ServicosRepository.dll&quot; &quot;$(TargetDir)ServicosService.dll&quot;" />
   </Target>
 
 </Project>
