@@ -1,4 +1,5 @@
-﻿using System;
+﻿using ServicosApp.Base;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -8,7 +9,7 @@ using System.Windows.Forms;
 
 namespace ServicosApp.Cadastros
 {
-    public partial class CadastroServico : Form
+    public partial class CadastroServico : CadastroBase 
     {
         public CadastroServico()
         {
